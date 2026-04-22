@@ -2,3 +2,7 @@
 /client/target/
 /server/target/
 /shared/target/
+.idea
+ARCHITECTURE.md
+README.md
+USER_GUIDE.md
